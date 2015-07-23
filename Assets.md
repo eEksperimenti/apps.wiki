@@ -34,9 +34,11 @@ V zgornjem primeru vidimo, da je izpisal tudi CH3 vrednost, ker je na grafu naš
 ### Zaklepanje oznak
 Če kliknemo na graf, se na položaj miške izriše navpična črtkana črta, izpisu pa se doda vrednost razlike med položajem črtkane črte in trenutnim položajem miške.
 
-https://cloud.githubusercontent.com/assets/12310432/8864588/08326ec2-31a4-11e5-813f-92e4f1f33585.png
+![](https://cloud.githubusercontent.com/assets/12310432/8864588/08326ec2-31a4-11e5-813f-92e4f1f33585.png)
 
 Če še enkrat kliknemo na graf se na položaj miške doda druga črtkana črta, izpis pa je v tem primeru opremljen z razliko vrednosti med obema črtkanima oznakama.
+
+![](https://cloud.githubusercontent.com/assets/12310432/8864602/2482565a-31a4-11e5-8e40-aa62fe064bca.png)
 
 Če še enkrat kliknemo na graf se črtkane črte izbrišejo.
 
