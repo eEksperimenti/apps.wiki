@@ -31,7 +31,7 @@ V zgornjem primeru vidimo, da je izpisal tudi CH3 vrednost, ker je na grafu naš
 ```
 ![](https://cloud.githubusercontent.com/assets/12310432/8864464/7d92f22e-31a2-11e5-811a-df69738387e0.png)
 
-### Zaklepanje oznak
+### Zaklepanje oznak (računanje razlik)
 Če kliknemo na graf, se na položaj miške izriše navpična črtkana črta, izpisu pa se doda vrednost razlike med položajem črtkane črte in trenutnim položajem miške.
 
 ![](https://cloud.githubusercontent.com/assets/12310432/8864588/08326ec2-31a4-11e5-813f-92e4f1f33585.png)
