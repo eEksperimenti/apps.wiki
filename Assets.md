@@ -12,3 +12,6 @@ dodamo
   <script src="../assets/flot/jquery.flot.crosshair.js"></script>
   <script src="../assets/value-picker.js"></script>
 ```
+## Funkcionalnosti
+Graf je opremljen z rdečo navpično črto (flot crosshair plugin). Vrednosti za izrisane krivulje se izpisujejo nad x osjo:
+![](https://cloud.githubusercontent.com/assets/12310432/8864350/3365120a-31a1-11e5-9b97-75a69cf94885.png)
