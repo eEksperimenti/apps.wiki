@@ -40,5 +40,5 @@ V zgornjem primeru vidimo, da je izpisal tudi CH3 vrednost, ker je na grafu naš
 
 ![](https://cloud.githubusercontent.com/assets/12310432/8864602/2482565a-31a4-11e5-8e40-aa62fe064bca.png)
 
-Če še enkrat kliknemo na graf se črtkane črte izbrišejo.
+Če še enkrat kliknemo na graf se črtkane črte zbrišejo.
 
