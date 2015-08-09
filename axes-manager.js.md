@@ -24,3 +24,12 @@ Ključna stvar je `div` z id-jem `nastavitve` - v tega namreč axes-manager izri
 ```html
 <div class="container" id="nastavitve"></div>
 ```
+#Parametri
+Nastavljamo lahko dva parametra: `am.div_id` in `am.yaxis2`, na primer:
+```javascript
+  <script src="../assets/axes-manager.js"></script>
+  <script type="text/javascript">
+     am.div_id='nastavitve'; //id razdelka za izris kontrol
+     am.yaxis2=true; //omogoči/onemogoči delovanje druge y osi
+//...
+```
