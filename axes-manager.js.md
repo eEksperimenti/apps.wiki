@@ -19,7 +19,6 @@ Potem pa npr. če želiš v "Signalni generator in osciloskop" dodati zavihek "N
 			</div>
           </div>
         </div>
-        </div>
 ```
 Ključna stvar je `div` z id-jem `nastavitve` - v tega namreč axes-manager izriše HTML kontrole:
 ```html
