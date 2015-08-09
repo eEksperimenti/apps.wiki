@@ -22,7 +22,5 @@ Potem pa npr. če želiš v "Signalni generator in osciloskop" dodati zavihek "N
 ```
 Ključna stvar je `div` z id-jem `nastavitve` - v tega namreč axes-manager izriše HTML kontrole:
 ```html
-<div  id="nastavitve"  class="panel-collapse collapse in"> 
-            
-          </div>
+<div class="container" id="nastavitve"></div>
 ```
