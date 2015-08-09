@@ -34,8 +34,12 @@ Nastavljamo lahko dva parametra: `am.div_id` in `am.yaxis2`, na primer:
 //...
 ```
 # Funkcionalnosti
-1. V ustreznem razdelku izriše kontrole:
+1. V ustreznem razdelku izriše kontrole.
 2. Če sta na eni y osi grafa izrisana vsaj dva seta podatkov, premakne 2. set podatkov na drugo os y.
 3. Spremembo parametra potrdimo s pritiskom na tipko enter.
 
 ![](https://cloud.githubusercontent.com/assets/12310432/9157061/1285e914-3eef-11e5-9949-dfa9db181a63.png)
+
+# Issues
+1. Pozicioniranje oznake na 2. y-osi je odvisno od dolžine teksta oznake.
+2. Ni kompatibilen z value-picker.js
